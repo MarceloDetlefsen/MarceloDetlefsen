@@ -101,8 +101,6 @@ Me encuentro en Ciudad de Guatemala y disponible para trabajar en proyectos full
 
 </div>
 
-<br>
-
 <div align="center">
 
 ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MarceloDetlefsen&theme=dracula)
