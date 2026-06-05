@@ -69,11 +69,45 @@ Me encuentro en Ciudad de Guatemala y disponible para trabajar en proyectos full
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [EcoScan](https://github.com/MarceloDetlefsen/frontend-trashclient) | Sistema de detección de residuos con visión por IA, registros geográficos y rutas de recolección | Next.js, Express, TypeScript, Prisma, SQLite, Cloudinary, MapLibre |
+| [EcoScan](https://github.com/MarceloDetlefsen/frontend-trashclient) · [demo](https://frontend-trashclient.vercel.app/dashboard) | Sistema de detección de residuos con visión por IA, registros geográficos y rutas de recolección | Next.js, Express, TypeScript, Prisma, SQLite, Cloudinary, MapLibre |
+| [Bodegas de Licores](https://github.com/eldmark/bodegas-frontend) · [demo](http://34.174.123.107:5173/index) | Plataforma de gestión y compra para bodega con catálogo, carrito, pedidos e inventario | Vue 3, TypeScript, Pinia, Express, Prisma, PostgreSQL, Clerk |
 | [Heritage Records](https://github.com/MarceloDetlefsen/proyecto2-db) | Sistema interno para tienda de música con inventario, ventas, reportes y control de roles | Phoenix, LiveView, Elixir, PostgreSQL, Docker |
+| [DragonStats](https://github.com/jdivass/MP_Project) | App móvil para gestión y visualización de estadísticas de torneos de fútbol | Kotlin, Jetpack Compose, MVVM, Firebase |
 | [Impostor](https://github.com/MarceloDetlefsen/Impostor) · [demo](https://impostor-gamma-dusky.vercel.app/) | Juego social de palabras con lobbies locales y remotos | HTML, CSS, JS vanilla, Elysia, Bun |
 | [Series Tracker](https://github.com/MarceloDetlefsen/frontend-proyecto1-web) · [demo](https://frontend-proyecto1-web.vercel.app/index.html) | App para llevar el control de series, episodios y ratings | HTML, CSS, JS vanilla, Go, SQLite |
 | [BestProfessor](https://github.com/MarceloDetlefsen/Back-Professor-Recommendation-System) | Sistema de recomendación de profesores universitarios basado en grafos | React, FastAPI, Neo4j, Python, Tailwind |
+
+---
+
+## Estadísticas
+
+<div align="center">
+
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MarceloDetlefsen&theme=dracula)
+![Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MarceloDetlefsen&theme=dracula)
+
+</div>
+
+<!-- <div align="center">
+
+[![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MarceloDetlefsen&theme=dracula)](https://github.com/MarceloDetlefsen)
+
+</div> -->
+
+
+<div align="center">
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=MarceloDetlefsen&theme=dracula)
+
+</div>
+
+<br>
+
+<div align="center">
+
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MarceloDetlefsen&theme=dracula)](https://github.com/MarceloDetlefsen)
+
+</div>
 
 ---
 
